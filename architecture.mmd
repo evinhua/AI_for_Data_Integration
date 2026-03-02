@@ -1,0 +1,36 @@
+graph TD
+    subgraph Data Sources
+        DS1[CDRs]
+        DS2[Network Logs]
+        DS3[Customer Profiles]
+        DS4[Support Tickets]
+    end
+
+    subgraph Data Ingestion Layer
+        IA[Ingestion Agent]
+    end
+
+    subgraph Knowledge Graph
+        KG[(Neo4j Graph Database)]
+    end
+
+    subgraph AI Agent Orchestration
+        MA[Monitoring Agent]
+        IAA[Impact Analysis Agent]
+        RSA[Resolution Suggestion Agent]
+        CA[Communication Agent]
+    end
+
+    subgraph LLM Services
+        LLM[Large Language Models]
+    end
+
+    DS1 & DS2 & DS3 & DS4 --> IA
+    IA --> KG
+    KG <--> MA
+    KG <--> IAA
+    KG <--> RSA
+    KG <--> CA
+    MA & IAA & RSA & CA <--> LLM
+    CA --> Notifications[Customer Notifications]
+    CA --> Alerts[Internal Alerts]

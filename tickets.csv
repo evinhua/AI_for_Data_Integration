@@ -1,0 +1,21 @@
+ticket_id,customer_id,timestamp,issue_description,status
+TICK_000,CUST_031,2026-03-02T00:46:19.572732,My data speed is very slow today.,Open
+TICK_001,CUST_013,2026-03-01T17:46:19.572749,I want to upgrade my service plan.,Open
+TICK_002,CUST_028,2026-03-02T03:46:19.573611,I'm experiencing frequent call drops in my area.,Open
+TICK_003,CUST_023,2026-03-01T20:46:19.573624,My data speed is very slow today.,Open
+TICK_004,CUST_092,2026-03-01T18:46:19.573628,How do I pay my bill online?,Open
+TICK_005,CUST_045,2026-03-02T02:46:19.573633,My data speed is very slow today.,Open
+TICK_006,CUST_083,2026-03-02T00:46:19.573922,I'm experiencing frequent call drops in my area.,Open
+TICK_007,CUST_000,2026-03-01T22:46:19.573930,International roaming is not working.,Open
+TICK_008,CUST_094,2026-03-02T01:46:19.573934,How do I pay my bill online?,Open
+TICK_009,CUST_036,2026-03-02T01:46:19.573938,International roaming is not working.,Open
+TICK_010,CUST_052,2026-03-02T03:46:19.574208,I'm experiencing frequent call drops in my area.,Open
+TICK_011,CUST_059,2026-03-02T03:46:19.574505,I'm experiencing frequent call drops in my area.,Open
+TICK_012,CUST_055,2026-03-01T23:46:19.574747,I'm experiencing frequent call drops in my area.,Open
+TICK_013,CUST_058,2026-03-01T21:46:19.575045,I'm experiencing frequent call drops in my area.,Open
+TICK_014,CUST_053,2026-03-02T02:46:19.575303,I'm experiencing frequent call drops in my area.,Open
+TICK_015,CUST_096,2026-03-02T01:46:19.575311,I want to upgrade my service plan.,Open
+TICK_016,CUST_034,2026-03-02T01:46:19.575314,My data speed is very slow today.,Open
+TICK_017,CUST_003,2026-03-01T17:46:19.575317,International roaming is not working.,Open
+TICK_018,CUST_039,2026-03-01T16:46:19.575321,How do I pay my bill online?,Open
+TICK_019,CUST_096,2026-03-02T03:46:19.575589,I'm experiencing frequent call drops in my area.,Open
