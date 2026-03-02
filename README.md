@@ -120,7 +120,7 @@ AI_for_Data_Integration/
 ## Next Steps
 
 1. ✅ Replace OpenAI with Claude - **DONE**
-2. ⬜ Add Neo4j knowledge graph
+2. ✅ Add Neo4j knowledge graph - **DONE**
 3. ⬜ Implement authentication (Cognito)
 4. ⬜ Add monitoring (CloudWatch)
 5. ⬜ Setup CI/CD pipeline
